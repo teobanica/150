@@ -1,0 +1,69 @@
+m=2 N=4 dimension=3 rank1=2 rank2=1 exact square identities passed
+m=3 N=9 dimension=6 rank1=3 rank2=3 exact square identities passed
+m=4 N=16 dimension=10 rank1=4 rank2=6 exact square identities passed
+m=5 N=25 dimension=15 rank1=5 rank2=10 exact square identities passed
+m=6 N=36 dimension=21 rank1=6 rank2=15 exact square identities passed
+m=7 N=49 dimension=28 rank1=7 rank2=21 exact square identities passed
+m=8 N=64 dimension=36 rank1=8 rank2=28 exact square identities passed
+All first-row splits, residual sizes 5..256 checked for the dimension loss.
+N=9, g=3, residual crossing bound 2 jump bound 1
+Integer cut estimates passed, N=2..256.
+m=2 r=2 N=8 scalar-diagonal parameters=4 exact Gram and two-table commutator passed
+m=2 r=3 N=12 scalar-diagonal parameters=5 exact Gram and two-table commutator passed
+m=2 r=4 N=16 scalar-diagonal parameters=6 exact Gram and two-table commutator passed
+m=2 r=5 N=20 scalar-diagonal parameters=7 exact Gram and two-table commutator passed
+m=2 r=7 N=28 scalar-diagonal parameters=9 exact Gram and two-table commutator passed
+m=3 r=2 N=18 scalar-diagonal parameters=9 exact Gram and two-table commutator passed
+m=3 r=3 N=27 scalar-diagonal parameters=12 exact Gram and two-table commutator passed
+m=4 r=2 N=32 scalar-diagonal parameters=16 exact Gram and two-table commutator passed
+intervals 2048 sum_of_ceilings 192367598156 upper_integral 144275698617/179200000000
+lower_rate 54440/300251 upper_offset 2670625/3677989
+PASS. The deficit is at least 0.1813 N - 0.73.
+sum of ceilings 201451767583 integral upper bound 1410162373081/1638400000000
+rate 6389/28000 offset 3763/3584
+PASS. Deficit > 0.22817 N - 1.05.
+grid 4096 scale 1000000 sum 7845462388 final 198037384287277
+I upper 1961365597/2500000000 W(1) 198037384287277/16777216000000
+deficit lower coefficient 2309090629/10000000000 offset 198037384287277/29360128000000
+PASS. Deficit > 0.2309 N - 6.75 with zero offset for nonminimal columns.
+Upper integral bound on 3/32 3/8 : 0.6760931392326124
+Upper integral bound on 3/8 3/4 : 0.2616910376216437
+Upper integral bound on 3/4 1 : 0.05972346778975435
+modulus=1009 cases=2739025
+rank=12 count=51
+rank=13 count=300
+rank=14 count=8853
+rank=15 count=2729821
+survivors=0
+PASS jet_verify.cpp, full modular ranks agree with jet_cuda.txt
+bin 1 2 128000 168436
+bin 2 2 505400 8427
+bin 2 6 8 850969
+bin 3 3 857140 8421
+bin 3 9 4 168421
+bin 4 4 835680 428
+bin 5 5 530294 421
+bin 6 6 236840 425
+bin 7 7 79635 21
+bin 8 8 20840 25
+bin 9 9 4621 35
+bin 10 10 1182 115
+bin 11 11 280 1
+bin 12 12 50 5
+bin 13 13 25 15
+bin 15 17 1 0
+PASS. All 3,200,000 cases accounted for. CPU and archived CUDA bins agree.
+PASS 5 cases 16000000 above square bound 0 largest nullity 15
+PASS 6 cases 2985984 above square bound 68 largest nullity 27
+cycles dimension rank bound multiplicity 9 23 13 16 1
+cycles dimension rank bound multiplicity 11 22 5 19 3
+cycles dimension rank bound multiplicity 15 22 10 17 6
+cycles dimension rank bound multiplicity 15 23 4 21 3
+cycles dimension rank bound multiplicity 17 22 6 19 12
+cycles dimension rank bound multiplicity 18 22 6 19 12
+cycles dimension rank bound multiplicity 18 22 8 18 6
+cycles dimension rank bound multiplicity 18 24 8 20 6
+cycles dimension rank bound multiplicity 19 22 6 19 12
+cycles dimension rank bound multiplicity 19 23 8 19 6
+cycles dimension rank bound multiplicity 21 27 12 21 1
+PASS. Exact quadratic obstructions agree in the displacement and physical calculations.

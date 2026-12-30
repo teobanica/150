@@ -1,0 +1,3 @@
+Upper integral bound on 3/32 3/8 : 0.6760931392326124
+Upper integral bound on 3/8 3/4 : 0.2616910376216437
+Upper integral bound on 3/4 1 : 0.05972346778975435

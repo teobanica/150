@@ -1,0 +1,3 @@
+intervals 2048 sum_of_ceilings 192367598156 upper_integral 144275698617/179200000000
+lower_rate 54440/300251 upper_offset 2670625/3677989
+PASS. The deficit is at least 0.1813 N - 0.73.

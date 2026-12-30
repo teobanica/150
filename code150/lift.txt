@@ -1,0 +1,8 @@
+m=2 r=2 N=8 scalar-diagonal parameters=4 exact Gram and two-table commutator passed
+m=2 r=3 N=12 scalar-diagonal parameters=5 exact Gram and two-table commutator passed
+m=2 r=4 N=16 scalar-diagonal parameters=6 exact Gram and two-table commutator passed
+m=2 r=5 N=20 scalar-diagonal parameters=7 exact Gram and two-table commutator passed
+m=2 r=7 N=28 scalar-diagonal parameters=9 exact Gram and two-table commutator passed
+m=3 r=2 N=18 scalar-diagonal parameters=9 exact Gram and two-table commutator passed
+m=3 r=3 N=27 scalar-diagonal parameters=12 exact Gram and two-table commutator passed
+m=4 r=2 N=32 scalar-diagonal parameters=16 exact Gram and two-table commutator passed
